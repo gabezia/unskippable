@@ -1,0 +1,12 @@
+{
+  "name": "unskippable",
+  "description": "Unskippable, a writing skill for Claude",
+  "owner": { "name": "avekss" },
+  "plugins": [
+    {
+      "name": "unskippable",
+      "source": "./plugins/unskippable",
+      "description": "Writes the message, email, post or page you've been putting off, in words people read and answer."
+    }
+  ]
+}
