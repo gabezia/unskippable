@@ -31,6 +31,7 @@ button,a{font:inherit;color:inherit;cursor:pointer;border:0;text-decoration:none
 .back{background:none;min-width:44px;min-height:44px;font-weight:800;padding:0 8px 0 0}
 .clicks{list-style:none;margin:0 0 22px;padding:0}.clicks li{background:#fff;border-radius:12px;padding:14px 18px;margin-bottom:8px;font-size:19px}
 .say{background:var(--ink);color:#fff;border-radius:12px;padding:18px 20px;margin:0 0 12px;font-size:20px;overflow-wrap:anywhere}
+.long{white-space:pre-wrap;font-size:16px;max-height:320px;overflow:auto}
 .gap{margin-top:20px}
 details{margin:14px 0 0;font-size:17px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}details p{margin:0 0 10px}
 @media(max-width:820px){body{display:block}aside{position:static;height:180px;padding:20px;background-size:auto 210%;background-position:right -30px top 22%}@media(max-width:560px){aside{background-position:right -150px top 22%}}@media(max-width:820px){main{padding:16px 20px 48px}nav{margin-bottom:14px}}
@@ -41,7 +42,7 @@ details{margin:14px 0 0;font-size:17px}summary{cursor:pointer;min-height:44px;di
 
 <section id="where"><h1>Where do you use Claude?</h1><p>Pick one and we'll go a step at a time. You can go back whenever you want.</p>
 <button class="pick" data-path="app"><b>The website or the app</b><small>claude.ai, or Claude on your computer. Pick this if you're not sure.</small></button>
-<button class="pick" data-path="code"><b>Claude Code</b><small>You'd know if you use this one.</small></button>
+<button class="pick" data-path="code"><b>Claude Code or another agent</b><small>Codex, Cursor and others. Paste one message and it does the rest.</small></button>
 <details><summary>I'm on my phone</summary><p>Open this page on a computer. Adding it is easier there.</p></details></section>
 
 <section id="switch"><h1>Turn on one switch</h1><p>Unskippable needs it to run. If it's already on, go to the next step.</p>
@@ -50,7 +51,7 @@ details{margin:14px 0 0;font-size:17px}summary{cursor:pointer;min-height:44px;di
 <details><summary>I can't find it</summary><p>In Claude, open Settings, then Capabilities. On some accounts the switch is called "Create and edit files". On a work account, your admin may have to turn it on.</p></details></section>
 
 <section id="add"><h1>Add Unskippable</h1><p>Copy this name first. You'll paste it in a second.</p>
-<div class="say" id="repo">avekss/unskippable</div>
+<div class="say" id="repo">gabezia/unskippable</div>
 <button class="go" data-copy="repo" data-copied="Copied. Now open the page">Copy</button>
 <ul class="clicks gap"><li>Click <b>Add</b>, then <b>Add marketplace</b></li><li>Paste the name and add it</li><li>Open <b>Unskippable</b> in the list and click <b>Add</b></li></ul>
 <a class="go" href="https://claude.ai/customize/plugins" target="_blank" rel="noopener">Open the page</a><button class="go next" data-next>It's added</button>
@@ -61,9 +62,23 @@ details{margin:14px 0 0;font-size:17px}summary{cursor:pointer;min-height:44px;di
 <a class="go" href="https://claude.ai/customize/plugins" target="_blank" rel="noopener">Open the page</a><button class="go next" data-next>It's on</button>
 <details><summary>I don't see that switch</summary><p>That's fine, Unskippable still works. Click <b>Check for updates</b> in the same place whenever you want the newest version.</p></details></section>
 
-<section id="ask"><h1>Ask Claude to add it</h1><p>Copy this, paste it into Claude Code and press Enter. Say yes if it asks. It also turns on automatic updates.</p>
-<div class="say" id="install">Install the Unskippable plugin for me. If I have an older copy at ~/.claude/skills/unskippable, move it to ~/.claude/unskippable-old first. Then run: claude plugin marketplace add avekss/unskippable, and: claude plugin install unskippable@unskippable. To get new versions automatically, set "autoUpdate": true on the unskippable entry under extraKnownMarketplaces in ~/.claude/settings.json, and change nothing else there. Tell me when it's done.</div>
-<button class="go" data-copy="install">Copy</button><button class="go next" data-next>It's added</button></section>
+<section id="ask"><h1>Let your agent do it</h1><p>Copy this, paste it into your agent and press Enter. Say yes if it asks.</p>
+<div class="say long" id="install">Install the Unskippable writing skill for me from https://github.com/gabezia/unskippable and do every step yourself.
+
+If you're Claude Code:
+1. If I have an older copy at ~/.claude/skills/unskippable, move it to ~/.claude/unskippable-old.
+2. Run: claude plugin marketplace add gabezia/unskippable
+3. Run: claude plugin install unskippable@unskippable
+4. In ~/.claude/settings.json, set "autoUpdate": true on the unskippable entry under extraKnownMarketplaces. Change nothing else in that file.
+
+If you're a different agent (Codex, Cursor or anything else that uses skills):
+1. Download the repo to a temporary folder.
+2. Copy the whole plugins/unskippable/skills/unskippable folder into your own skills folder. If there's already one there, move the old one out of the skills folder first.
+
+Then run scripts/selftest.py from the installed skill with Python 3. If it doesn't end in "Everything works", fix it and run it again.
+
+When it's done, tell me to start a new chat and say "start Unskippable".</div>
+<button class="go" data-copy="install" data-copied="Copied. Now paste it into your agent">Copy</button><button class="go next" data-next>It's added</button></section>
 
 <section id="check"><h1>See if it works</h1><p>Close Claude and open it again, start a <b>new</b> chat, paste this and send it.</p>
 <div class="say" id="testline">Unskippable, test yourself</div>
@@ -82,7 +97,7 @@ details{margin:14px 0 0;font-size:17px}summary{cursor:pointer;min-height:44px;di
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 const paths={app:['where','switch','add','sync','check','done'],code:['where','ask','check','done']};
 const fixes={app:['Find Unskippable in your plugins in Claude and make sure it\'s <b>on</b>.','Make sure <b>Code execution and file creation</b> is on, in Settings under Capabilities.','Use a <b>new chat</b>.','Still stuck? Remove it and add it again.'],
-code:['Close Claude Code, open it again and <b>start a new chat</b>.','Type <b>/unskippable:unskippable</b> and press Enter.','Still stuck? Go back and paste the install message again.']};
+code:['Close your agent, open it again and <b>start a new chat</b>.','In Claude Code, type <b>/unskippable:unskippable</b> and press Enter.','Still stuck? Go back and paste the install message again.']};
 const tries=[['Get my money back','Use Unskippable. Marcus owes me $240 for the Airbnb in October and I need it for rent. Write the text.'],
 ['Say sorry','Use Unskippable. My client Dana is still waiting for videos I promised on Monday, and I never told her they were late. She gets them tomorrow. Write the email.'],
 ['Fix something stiff','Use Unskippable. This sounds like AI, fix it: "I hope this email finds you well! I wanted to reach out regarding our meeting on Friday. Unfortunately I will be unable to attend."'],

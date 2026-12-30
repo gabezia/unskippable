@@ -1,7 +1,7 @@
 {
   "name": "unskippable",
   "description": "Unskippable, a writing skill for Claude",
-  "owner": { "name": "avekss" },
+  "owner": { "name": "gabezia" },
   "plugins": [
     {
       "name": "unskippable",
