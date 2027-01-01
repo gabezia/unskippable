@@ -8,7 +8,7 @@ In a blind game, this skill lost all twelve needs to plain Claude or to "neither
 
 ## How to write it
 
-1. **Read the facts, then put them away.** Never build from the brief's sentences or its order. Half the words in the losing pieces were lifted from the brief, and it read like a filled-in form.
+1. **Read the facts, then put them away.** (A story the sender told in their own words is different: keep their telling and fix only what needs it.) Never build from the brief's sentences or its order. Half the words in the losing pieces were lifted from the brief, and it read like a filled-in form.
 2. **Pick the one thing they need to know.** Most of the other facts stay out. Keep what the reader would be hurt or stuck without: a date, a price, what leaked, who to call.
 3. **Say it out loud as the sender, to that one person, once, without stopping.** Write down what came out. That's the draft. Don't improve it into copy. Fix only what's wrong, unclear or untrue.
 4. **Keep the worn phrase.** "Sorry", "thanks for asking", "no worries", "hope it goes ok", "please try again". People use them because they work. Swapping each for something fresher is what sounds like AI.
@@ -72,7 +72,7 @@ None of twelve offered a firm swap. Six said sorry. The longest was 26 words. Fo
 - Could someone point to each line and say what it's doing? Make some lines just talk.
 - Is it longer than a real one would be? Cut whole facts, not words.
 - Take off the last line. Better? Leave it off.
-- `python3 '<skill-dir>/scripts/check.py' --type <type> --brief <brief file> <draft>` shows how much was lifted from the brief.
+- `python3 '<skill-dir>/scripts/check.py' --type <type> --brief <brief file> <draft>` shows how much was lifted from the notes. Lines starting with `>` in the brief are the sender's own words and don't count.
 - Then the lineup in [team.md](team.md).
 
 The evidence is uneven: many real texts, very few cold emails, notifications, landing pages and listings, and nothing real for asking a friend for money. Trust the user's next verdict over this file.

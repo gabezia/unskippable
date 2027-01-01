@@ -166,11 +166,34 @@ def main_copy(body):
     return body
 
 
+SHORT = re.compile(r"(?i)(?:^|[\s(])(?:[a-z]|(?:[a-z]\.)+[a-z]|mr|mrs|ms|dr|st|vs|etc|approx|no|inc|ltd|min|hrs?)\.$")
+
+
 def sentences(t):
+    """Splits before a capital, and before a lowercase word too, for people who never use capitals."""
     out = []
     for block in re.split(r"\n+", t):
-        out += [s.strip() for s in re.split(r"(?<=[.!?])[\"'”’)]*\s+(?=[\"'“‘(]?[A-Z0-9$])", block) if len(words(s)) > 0]
+        parts = []
+        for s in re.split(r"(?<=[.!?])[\"'”’)]*\s+(?=[\"'“‘(]?[A-Z0-9$])", block):
+            start = 0
+            for m in re.finditer(r"(?<=[^.\s][.!?])\s+(?=[a-z])", s):
+                if not SHORT.search(s[start:m.start()]):      # not after "e.g." or "p.m."
+                    parts.append(s[start:m.start()])
+                    start = m.end()
+            parts.append(s[start:])
+        out += [s.strip() for s in parts if len(words(s)) > 0]
     return out
+
+
+def brief_runs(brief):
+    """Three-word runs from the notes. Lines starting with > and anything in quotes are somebody's real words, free to keep."""
+    def runs(t):
+        w = words(t.lower())
+        return {tuple(x.strip(".,") for x in w[i:i + 3]) for i in range(len(w) - 2)}
+    own = re.findall(r"(?m)^\s*>\s?(.*)$", brief)
+    notes = re.sub(r"(?m)^\s*>.*$", "", brief)
+    said = re.findall(r"[\"“]([^\"“”\n]+)[\"”]", notes)
+    return runs(notes) - runs("\n".join(own)).union(*(runs(s) for s in said))
 
 
 def syllables(w):
@@ -342,11 +365,11 @@ def check(raw, kind, facts=None, today=None, step=None, brief=None):
 
     # Sounds written, not said
     if brief:
-        w, b = words(everything.lower()), words(brief.lower())
-        runs = {tuple(b[i:i + 3]) for i in range(len(b) - 2)}
+        w = [x.strip(".,") for x in words(everything.lower())]
+        runs = brief_runs(brief)
         lifted = {j for i in range(len(w) - 2) if tuple(w[i:i + 3]) in runs for j in (i, i + 1, i + 2)}
         if len(w) >= 8 and len(lifted) / len(w) > .3:
-            add("brief-echo", f"{len(lifted) / len(w):.0%} of the words come straight from the brief. Put it away and say it.")
+            add("brief-echo", f"{len(lifted) / len(w):.0%} of the words come straight from the notes. Put them away and say it. If they're the sender's own words, start those lines in the brief with > and keep them.")
     if kind in {"message", "transactional", "screen"}:
         for line in main.split("\n"):
             line = re.sub(r"^\W*[^:\n]{1,60}:\**[ \t]+", "", line) if kind == "screen" else line

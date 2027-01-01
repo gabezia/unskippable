@@ -20,6 +20,8 @@ Read this before writing any post, caption or script, with the Posts rules in [t
 | **Say this instead** | the kind thing nobody takes up, then a version they can say yes to |
 | **A share** (one per batch at most) | see "The share that wins" below |
 
+**This is for ideas you picked. When the person brings a story and asks for it as a post, write it.** Keep their words, every part they told and their joke as they said it. That beats the cutting rules below and in the other files. If a line would be better gone, show their version first and offer the shorter one. Tell them in one line that it's a try.
+
 So for a real post:
 
 1. **Start from what this person wants to say or has in hand today:** something they made, found, learned or did. Topics picked for them mostly failed.
@@ -85,7 +87,7 @@ Many of the keepers are about **people who won't say what they mean**: somebody 
 2. **Read [greats.md](greats.md)** and pick the form that fits what happened. The material picks the form.
 3. **Write the ending first.** It's the line where the reader gets it. Everything before it exists to set it up, and nothing comes after it.
 4. **Write at least 25,** from different moments. The first ten are usually everybody's.
-5. **Kill** every one that matches a row in "What gets killed", and anything that reads as AI: two matching halves, three of anything for rhythm, a short dramatic last line, a neat reversal, a line that could go on a poster, a wise tone.
+5. **Kill** every one that matches a row in "What gets killed" (only for ideas you picked, see the top), and anything that reads as AI: two matching halves, three of anything for rhythm, a short dramatic last line, a neat reversal, a line that could go on a poster, a wise tone.
 6. **Point to the one noun a stranger would remember tomorrow.** If it's "person", "people" or "someone", there isn't one. A detail anyone could make up (cold coffee, 3am) doesn't count.
 7. **Delete the last sentence.** If it got better, delete again.
 8. **Say it out loud as a text to one friend.** Keep the blunt word they'd really use. Leave it a little uneven.

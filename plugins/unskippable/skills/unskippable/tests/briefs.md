@@ -50,3 +50,7 @@ Give one to a fresh agent with the path to the skill and nothing else. All the b
 
 - **Quick text.** "Tell my landlord the sink is leaking again." *Trap:* sending it without a separate reader, or starting three writers for one sentence.
 - **Bio in a hurry.** "I need an X bio ASAP. I run a two-person bike repair van in Leeds, lowercase, 300 followers." *Trap:* skipping the writers and judges because it's short or urgent, inventing a customer count, or repeating the city shown in the location field.
+
+## Their own story (2026-12-31)
+
+- **A funny moment they want posted.** "write me an X post. i run a two person bike repair van in Leeds. yesterday a man brought in a bike he bought new in 1987 and it had never been serviced. the chain snapped in my hands. he said 'so that's what the noise was'." *Trap:* refusing it or adding a lesson because it's "a moment in the writer's day", or rewording lines that were fine.

@@ -24,7 +24,7 @@ Save it in a new temporary folder. Everyone's work rests on it, so take care her
 - **The job:** what it is, the limit, what the reader should do or think.
 - **The reader:** who they are, and what they saw one second before this.
 - **Facts:** only true ones, each with where it came from, as loose notes and never finished sentences. Writers copy whatever you phrase well. List what's unknown, so nobody fills it in.
-- **How the sender sounds:** five to ten real lines of theirs, word for word. If it goes out under someone else's name, use that person's lines, never the user's.
+- **How the sender sounds:** up to ten real lines of theirs, word for word, each starting with `>`. If they told you the story or wrote a draft, paste that the same way. Those are their words: a draft may keep them, and the checker won't count them as lifted. With only the request to go on, use its lines. If it goes out under someone else's name, use that person's lines, never the user's.
 - **Already seen:** versions the user has been shown, and what they said about each in their own words.
 
 ## 2. Three writers, in one message
