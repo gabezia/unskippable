@@ -8,7 +8,7 @@ A page answers a skeptical person's questions in the order they'd ask them. Stru
 2. **Do they understand my problem?** Show it in particulars. Skip it if the visitor arrives already convinced.
 3. **How does it work?** Real steps with real times. Three steps isn't a law.
 4. **Why should I believe it?** The best proof you have, next to the claim it supports.
-5. **What do I get, and for how much?** Plain, complete, no surprises.
+5. **What do I get, and for how much?** Plain, complete, no surprises. Rule 2 in [taste.md](taste.md) says when the price stays out.
 6. **What if it goes wrong?** Guarantee, cancellation, what happens after they click.
 7. **Why today?** Only if true.
 8. **The ask again,** in the same words.
@@ -19,7 +19,7 @@ Merge or skip what this visitor already knows. Someone from a search for the exa
 
 - **Headline:** the outcome or the offer, in words the customer uses. A stranger should be able to say what you sell after reading it once.
 - **Support line:** how, for whom, or the detail that makes the headline believable. Not the headline again.
-- **Button:** what they get. Under it, the line that removes the last worry: "Two minutes to set up. No card."
+- **Button:** what they get. Under it, the line that removes the last worry: "Two minutes to set up. Cancel any time."
 - **Match the source.** The page repeats the promise and key words of the ad or email that sent them.
 
 ## The rest

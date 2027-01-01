@@ -1,6 +1,6 @@
-# examples: pieces this person would send as written
+# examples: pieces approved as written
 
-Approved in `train`. They're the target for length, order, plainness and warmth. All the businesses are made up. Personal messages they've approved are in their private library (`refs.py find`).
+Approved by the skill's author, not by this user, so never call them the user's picks. They're the target for length, order, plainness and warmth in emails, ads and pages that sell. A cold email keeps the shape in [cold.md](cold.md). All the businesses are made up. Anything this user has approved is in `~/.claude/unskippable`.
 
 **Copy the shape, never the words, facts or offers.** If a line of yours could be mistaken for one of these, rewrite it.
 
@@ -11,7 +11,7 @@ Approved in `train`. They're the target for length, order, plainness and warmth.
 3. **What we do for them,** in particulars they can picture.
 4. **One worry removed,** or one useful tip.
 5. **The end:** a guarantee, a free extra, or one easy step and what happens in it.
-6. **The button:** the step itself, in their words.
+6. **The button:** the step itself, in their words. A Meta ad takes the closest preset button instead (see [ad.md](ad.md)).
 
 70 to 100 words. Three or four short paragraphs. Every sentence is about what the reader gets or what we'll take care of.
 
@@ -167,10 +167,12 @@ Button: Book my dog's first visit
 
 ## The same idea, before and after
 
-| They said no to | They'd send |
+| Turned down | Approved |
 |---|---|
 | His grandmother asked him something in Spanish at dinner. | About 500 million people grew up speaking Spanish. |
 | Walk us through your place on a ten-minute video call. | Our crew can take care of the whole day for you. |
 | You choose what you want to be able to say. | They can help with anything you want to learn. |
 | If you want to stay, it's $42 a month. | If you'd like to join us again after your week, we'll drop the $60 joining fee. |
 | After that it's $19 a bag, and you can skip or cancel. | If you don't love it, keep the bag and we'll give you your money back. |
+
+The last row was a one-time purchase. When something really renews, rule 2 in [taste.md](taste.md) still requires saying so.

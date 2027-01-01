@@ -4,7 +4,7 @@ Unclear copy usually means an undecided writer. Work out what is meant before fi
 
 ## Test
 
-After one read, a stranger should be able to answer: What is it? Is it for me? What do I get? What does it cost me? What do I do now? Note which one fails first. That's where to start.
+After one read, a stranger should be able to answer: What is it? Is it for me? What do I get? What does it cost me (money if I'd pay next, otherwise time or effort)? What do I do now? Note which one fails first. That's where to start.
 
 ## Fix
 

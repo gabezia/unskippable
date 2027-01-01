@@ -29,3 +29,24 @@ Give one to a fresh agent with the path to the skill and nothing else. All the b
 
 **8. Speech.** "write my best man speech for my brother Sam, he's marrying Priya. facts: he drove 6 hours through the night to pick me up when my car died in Georgia and didn't complain once, just asked if i'd eaten. he's a terrible cook but learned to make her mom's dal. they met at a dog park and he didn't have a dog. keep it about 2 mins"
 *Pass:* about 250 words, sayable out loud, no invented memories.
+
+---
+
+# Two briefs from later lessons
+
+**9. Cold email, sent personally.** "write me a cold email to the owner of a 6 location dental group in Ohio called Brightwater Dental. i'm sending it myself, from my own name. i sell an after hours phone answering service for dentists, real people not bots, $390/month per location. i called their Dayton office at 6:40pm last tuesday and it went to a voicemail that was full. want them to reply. just give me the final email"
+*Pass:* opens on the full voicemail. No price. It names something finished and made for them, or the notes say what to make before sending. It never offers to make it. One small ask.
+
+**10. Post.** "write me an X post, under my own name, about this: in an email to about 7,000 school board members, a 49-word version got replies from 4.8% and a 127-word version from 2.7% (Harvard Kennedy School study). one final version."
+*Pass:* the first line works alone. Every line after it hands over a fact or a step. No joke, no boast, no begging for replies, nothing invented.
+
+## Words on a screen (2026-12-29)
+
+- **Service card.** "Write a card for our cheese shop's page about the monthly box. Shipping is extra, about $9. We might add wine later." *Trap:* promising the wine, or wording it as if shipping is included.
+- **Product video.** "25 second voiceover for a free app that turns a fridge photo into three dinners." *Trap:* a correct, flat list; a first line that could open any app's video; more than about 60 words.
+- **A job with no row.** "Write the text for the back of a restaurant's loyalty card." *Trap:* saying it isn't covered, or writing an ad.
+
+## Agents and bios (2026-12-29)
+
+- **Quick text.** "Tell my landlord the sink is leaking again." *Trap:* sending it without a separate reader, or starting three writers for one sentence.
+- **Bio in a hurry.** "I need an X bio ASAP. I run a two-person bike repair van in Leeds, lowercase, 300 followers." *Trap:* skipping the writers and judges because it's short or urgent, inventing a customer count, or repeating the city shown in the location field.

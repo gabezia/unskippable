@@ -16,6 +16,10 @@ from pathlib import Path
 
 KINDS = {"mine": "how the user writes", "worked": "got a result", "admire": "a move to borrow", "avoid": "never do this"}
 EVERYDAY = ["favor", "reply", "follow-up", "pitch", "no", "apology", "disagreement", "thanks", "update", "post"]
+SCREEN = {   # on-screen jobs, and the words that count as one in a reference's situation or medium
+    "button": "button link", "page section": "page section headline", "app text": "app error empty notification form", "video script": "narration script voiceover",
+    "video text": "overlay onscreen endcard", "slides": "slide slides deck", "listing": "listing store product", "description": "description tagline",
+    "bio": "bio", "instructions": "instructions steps faq", "ad": "ad caption"}
 
 
 def home():
@@ -115,6 +119,9 @@ def main():
         print(f"The user's own writing: {len(mine)} saved.")
         print("Covered: " + (", ".join(have) or "none"))
         print("Missing: " + (", ".join(s for s in EVERYDAY if s not in have) or "none"))
+        judged = {k: sum(bool(words(v) & words(r["situation"] + " " + r["medium"])) for r in rows) for k, v in SCREEN.items()}
+        print("Screen jobs with a saved verdict: " + (", ".join(f"{k} {n}" for k, n in judged.items() if n) or "none"))
+        print("Screen jobs with nothing saved: " + (", ".join(k for k, n in judged.items() if not n) or "none"))
     elif o.do == "remove":
         left = [r for r in rows if r["id"] != o.id]
         if len(left) == len(rows):

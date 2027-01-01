@@ -41,11 +41,11 @@ Pick the one or two that fit. A message using six is a sales page wearing a swea
 
 Useful, but smaller and messier in real life than in studies.
 
-- **Shorter gets answered.** In an email to about 7,000 school board members, 49 words got replies from 4.8% and 127 words from 2.7%. ([Harvard](https://www.hks.harvard.edu/sites/default/files/HKSEE/HKSEE%20PDFs/Write%20shorter%20messages.pdf))
+- **Shorter gets answered.** In a survey email to about 7,000 school district leaders, 4.8% clicked through from the 49-word version and 2.7% from the 127-word one. ([Harvard](https://www.hks.harvard.edu/sites/default/files/HKSEE/HKSEE%20PDFs/Write%20shorter%20messages.pdf))
 - **Follow-up questions make people like you more** in one-to-one conversation. People watching from outside didn't see it that way. ([study](https://dash.harvard.edu/handle/1/35647952))
 - **In an apology, taking responsibility matters most and offering a repair comes second.** Asking for forgiveness matters least. ([Ohio State](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/))
 - **Thank-you notes land better than writers expect.** People worry about wording, and readers notice the warmth. ([study](https://pubmed.ncbi.nlm.nih.gov/29949445/))
-- **Saying "you're free to say no" gets more yeses** across 52 experiments, but the authors warn many of those studies were weak. ([review](https://open.lnu.se/index.php/metapsychology/article/view/2640))
+- **"You're free to say no"** is kind, and safe to add. Don't count on it for more yeses: the better studies found no reliable gain. ([review](https://open.lnu.se/index.php/metapsychology/article/view/2640))
 - **In a disagreement, showing you heard them makes you more persuasive,** as does "sometimes" or "I think" over "clearly". ([study](https://www.hks.harvard.edu/publications/conversational-receptiveness-improving-engagement-opposing-views))
 
 ## The line

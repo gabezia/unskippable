@@ -13,9 +13,9 @@ A compliment is not an observation. "Loved your recent post!" shows nothing. "Yo
 1. **Observation:** what you noticed, in their terms.
 2. **Consequence:** what that usually costs or means. Say "usually" or "often"; you don't know their numbers.
 3. **Credibility:** one line, one relevant result, only if true. No company history.
-4. **Small ask:** answerable in under ten seconds, and better still an offer to do something useful for them first. Never one that scolds. "Worth sending the two-page version?" is easier than "Do you have 30 minutes on Thursday?"
+4. **Value, then a small ask.** When the user sends it personally, rule 15 in [taste.md](taste.md) applies. Name the finished thing right after the observation. Then an ask answerable in under ten seconds. Never one that scolds. "Want the other two?" is easier than "Do you have 30 minutes on Thursday?"
 
-For the subject, use the cold row in [subject.md](subject.md). Close with a name. No banner, no images, no attachment, no more than one link and preferably none in the first email.
+For the subject, use the cold row in [subject.md](subject.md). Close with a name. No banner and no images. One link or attachment at most: the thing you made for them.
 
 ## Follow-ups
 
@@ -32,7 +32,7 @@ Two or three, several days apart, each adding something: a different angle, an e
 
 ## Rules
 
-US commercial email law covers business email too. It needs an honest sender and subject, a postal address, and a way to opt out that is honored within 10 business days. Other countries can require consent first; mention it if the recipients are abroad. Google's sender rules also say not to email people who didn't sign up, so small, careful batches are safer for the domain than volume. Keep the opt-out human: "If this isn't for you, tell me and I won't write again."
+US commercial email law covers business email too. It needs an honest sender and subject, a postal address, and a way to opt out that is honored within 10 business days. Other countries can require consent first; mention it if the recipients are abroad. Google's sender rules also say not to email people who didn't sign up, so small, careful batches are safer for the domain than volume. When the user wants the opt-out in the email, keep it human: "If this isn't for you, tell me and I won't write again."
 
 ## Final test
 

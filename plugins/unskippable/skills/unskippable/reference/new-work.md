@@ -14,15 +14,15 @@ Five lines, for yourself:
 - **Belief now → belief needed:** what they think today, and the one thing they must believe to act.
 - **Best proof:** the strongest true thing available.
 - **Real objection:** what they'd say to a friend, not to you.
-- **The offer in one breath:** what they get, for how much, at what risk. If you wouldn't act on it yourself, words won't save it. Tell the user in one line and suggest a stronger version for them to confirm (a free first step, a guarantee, a bonus, a chore taken off their hands). Never write unconfirmed terms into the copy as fact.
+- **The offer in one breath:** what they get, for how much, at what risk. If you wouldn't act on it yourself, rule 10 in [taste.md](taste.md) applies: say so and suggest a stronger one (a free first step, a guarantee, a bonus, a chore taken off their hands). Never write unconfirmed terms into the copy as fact.
 
-How aware they are decides the opening. Knows you and the offer: lead with the offer. Knows the problem: lead with the problem, seen up close. Knows neither: lead with the result they'd get, or a surprising fact from their own life that makes the offer make sense. In every case they know what's being sold by line two.
+How aware they are decides the opening. Knows you and the offer: lead with the offer. Knows the problem: lead with the problem, seen up close. Knows neither: lead with the result they'd get, or a surprising fact from their own life that makes the offer make sense. Rule 3 in taste.md holds in every case.
 
 ## 2. Find the angle
 
 Pull four to six proven pieces for this kind of copy ([proven.md](proven.md)) and note what made each work.
 
-**Selling copy:** the angle is which benefit leads. List the seven biggest things the reader gets, or gets out of, using at least one mechanism from the proven pieces. Pick the one they'd feel most, even if it isn't the one the brief talks about most. Leave out scenes and stories about other people. Then go to step 5.
+**Selling copy:** the angle is which benefit leads. List the seven biggest things the reader gets, or gets out of, using at least one mechanism from the proven pieces. Pick the one they'd feel most, even if it isn't the one the brief talks about most. Then go to step 5.
 
 **Everything else:** an angle is a way in, not a topic: whose eyes, which moment, what tension. First write down the piece this category always runs and its obvious opposite. Those two are spent. Then list seven, strongest first, from at least three sources: the reader's day, the product's odd details, how it is made, what the reader does instead today, what people get wrong, a real customer's words, a number that surprises, the moment after it works.
 

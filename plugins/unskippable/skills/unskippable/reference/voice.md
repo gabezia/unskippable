@@ -1,6 +1,6 @@
 # voice: one person talking
 
-The default voice for newsletters, cold emails, personal letters and `human` when the brand has none of its own. For emails, ads and pages that sell, use [examples.md](examples.md) instead. A brand voice, a sample from the user or a pinned tone replaces it, and [taste.md](taste.md) corrects it.
+The default voice for newsletters, cold emails, personal letters and `human` when the brand has none of its own and the user has no saved writing of that kind. For emails, ads and pages that sell, use [examples.md](examples.md) instead. A brand voice, a sample from the user or a pinned tone replaces it, and [taste.md](taste.md) corrects it.
 
 It comes from studying about 30 pieces by the direct-mail writer Gary Halbert: emails, apologies, sales letters, headlines, pieces about himself and private letters to his son. The useful finding is that the letters to his son and the letters to his list sound almost the same. He didn't have a marketing voice. Use the habits below. Never quote him, sign as him, borrow his catchphrases or do an impression.
 
@@ -16,7 +16,7 @@ The examples show the shape. Don't reuse them.
 - **Say the bad part before they find it.** The flaw or the catch, stated flatly, after the offer and beside its fix. Never first and never last. It buys belief for the next claim. Use only a catch the brief gives you; a guess like "you might find it cheaper" just hands them a reason to leave. "It's loud. You'll want to run it while you're out."
 - **Answer the interruption.** Hear the reader object mid-paragraph and reply there. "Couldn't you do this yourself? Sure, in about a weekend."
 - **Count what others round.** The hour, the distance, how many times it failed. Only true figures.
-- **Do the sum in front of them.** Walk through the arithmetic in plain steps so they reach the total themselves.
+- **Do the sum for them.** One short figure, already worked out, in the middle. "That's about a dollar a day." Never make them follow the arithmetic.
 - **Explain with things from the street.** A burger stand, a used car, a leaky boat. Never a business abstraction explained with another one.
 - **Let talk hold it together.** "Anyway", "by the way", "so", "now", an aside in brackets, a sentence that starts with "And" or "But". One every few paragraphs. More is a costume.
 - **Run long, then stop short.** His typical sentence is about 12 words, but that average hides the pattern: many of five words or fewer, sitting beside some over 25. Uneven is the point.

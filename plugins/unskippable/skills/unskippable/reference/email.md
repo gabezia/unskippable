@@ -12,14 +12,14 @@ An email competes with a boss, a school and a delivery notice. It wins by being 
 ## Shape
 
 1. **Subject and preview** as one two-part thought. Read [subject.md](subject.md).
-2. **First line** pays off the subject at once by adding to it, never by repeating it. It also shows in the inbox when no preview is set. No greeting ritual.
-3. **The offer.** By line two when selling: what they get, with the price only if they'd pay on the next screen. Then what happens after they click.
+2. **First line** pays off the subject at once by adding to it, never by repeating it. It also shows in the inbox when no preview is set. No greeting ritual. A plain "Hi Dana," is fine.
+3. **The offer.** What they get, then what happens after they click. Rules 2 and 3 in [taste.md](taste.md) say where the price and the offer go.
 4. **The reason.** Why this matters to them, through one benefit, fact or proof.
 5. **The doubt.** The one real objection, answered in a sentence.
 6. **The ask.** One link or button, in words they'd say. On a longer email, repeat the same ask near the end.
 7. **P.S.** only when it earns its place: the deadline, the guarantee, or the most human line. Many readers jump to it.
 
-**Length follows the ask.** A known offer to a warm list needs 70 to 100 words, and rarely more than 125. A new idea or a higher price can take 200 to 400 if each paragraph earns the next. Longer than that belongs on a page.
+**Length follows the ask.** A known offer to a warm list needs 70 to 100 words. Past 100, cut. A new idea or a higher price can take 200 to 400 if each paragraph earns the next. Longer than that belongs on a page.
 
 ## By type
 

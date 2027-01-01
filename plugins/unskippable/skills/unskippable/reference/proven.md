@@ -10,7 +10,7 @@ Trust `solid` first. `weak` is for ideas. `warning` shows what to avoid.
 
 ## What keeps showing up
 
-- **One person in one moment** beats the issue, the category and the moral.
+- **One person in one moment** is easier to picture than an issue, and it's how most stories people love are built. In fundraising the proof is thin: pooled studies put the effect near zero. Selling copy opens on the reader and what they get.
 - **A plain note from a person** often beats a designed template, most clearly in fundraising email.
 - **Their own history** is the strongest opening: what they bought, asked for or left behind, and when.
 - **Exact beats warm.** A date, an amount, a number of minutes. Naming the shipping day has beaten money off.

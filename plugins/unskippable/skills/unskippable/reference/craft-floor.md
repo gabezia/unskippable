@@ -1,14 +1,13 @@
 # Craft floor
 
-Read right before writing. Apply it silently. A pinned brief or project rule overrides anything here except the honesty section.
+Read right before writing. Apply it silently. This file holds the craft that never changes with training. What the user has taught lives in [taste.md](taste.md), and nothing here repeats it. A pinned brief or project rule overrides anything here except the honesty section.
 
 ## The order that works
 
 1. **Say it out loud first.** Write one sentence as you would tell a friend: "You know how ___? This ___, so you can ___." That sentence is the piece. Everything else supports it or goes.
-2. **Start where the reader already is.** When selling, that's what they get, said by line two. A moment or object can open the piece only if it also makes plain what this is about.
-3. **Earn each next line.** The job of line one is line two. If a line could be removed without a gap, remove it.
-4. **Show, then say.** Evidence first, conclusion second, or let them reach the conclusion.
-5. **Ask plainly.** What to do, what happens after, how little time or risk it takes. Keep the step small: ask for nothing that could be done for them or left until the call.
+2. **Start where the reader already is.**
+3. **Show, then say.** Evidence first, conclusion second, or let them reach the conclusion.
+4. **Ask plainly.** What to do, what happens after, how little time or risk it takes.
 
 ## Past competent
 
@@ -17,16 +16,14 @@ Most drafts stop once the facts are in a sensible order. That is where the work 
 - **Choose the one idea and demote the rest.** Every fact either serves it, sits in one plain line, or goes. Six facts at equal volume is a leaflet.
 - **Name the hesitation nobody mentions.** Why hasn't this person acted already? If they saw the price and went quiet, or used you once and not again, that reason is the email. When you're guessing, write it so a wrong guess does no harm.
 - **Make the hidden cost visible.** The loss that hurts is often the one they never find out about. Show the moment it happens.
-- **Decide whether the price belongs here at all.** If they pay on the next screen, show it. If the next step is a call, a visit or something free, sell that step and leave money for the conversation. Anything that renews or charges automatically after the click is always said.
-- **When it does belong, put it beside something.** Alone, a number is only an expense. Set it against what the problem costs, what they pay now, or what's included, using true figures. With no real comparison to make, state the price plainly and move on; hinting that they should do the sum reads as coy.
+- **When the price belongs in the copy, put it beside something.** Alone, a number is only an expense. Set it against what the problem costs, what they pay now, or what's included, using true figures. With no real comparison to make, state the price plainly and move on; hinting that they should do the sum reads as coy.
 - **Turn how it's made into what they get.** A process detail matters once it reaches their hands, mouth, house or evening.
-- **Give before you ask.** The strongest ask often offers to do a small, useful thing first. Offer only what the user could really do, and flag it for them to confirm.
-- **Leave one line worth repeating.** Not a slogan: a fact or picture they'd tell someone about.
+- **Leave one line worth repeating,** when selling or posting. Not a slogan: a fact or picture they'd tell someone about. In a message, a reply or an apology, leave it out: it's the line that sounds like AI.
 
 ## Verify
 
 - **Specificity.** Every main claim carries a number, name, place, object or scene that is true. Swap in a rival's name: if the line still works, rewrite it.
-- **Reader in the room.** "You" appears before "we". Features arrive attached to what the reader gets.
+- **Reader in the room.** The reader shows up in the first line. Features arrive attached to what the reader gets.
 - **One ask.** Repeat the same ask if the piece is long. Never offer a second destination.
 - **Button and link words** finish the sentence "I want to ___". "Send me the sample chapter" works. "Submit" and "Learn more" rarely do.
 - **Doubt answered.** Name the strongest reason not to act and answer it near the ask, once, calmly.
@@ -41,7 +38,7 @@ These are what copy sounds like when nobody chose. Rewrite the line, don't swap 
 
 **Openings**
 - "I hope this email finds you well", "I wanted to reach out", "In today's fast-paced world". Start at the second paragraph; it is usually the real first one.
-- "Are you tired of…?" and "What if I told you…?" Name the thing they're tired of as a scene instead.
+- "Are you tired of…?" and "What if I told you…?" Say what they get instead.
 - "Let's face it", "Here's the thing", "The truth is". Say the thing.
 
 **Shapes**

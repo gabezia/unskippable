@@ -13,9 +13,9 @@ Pick one, commit, and quiet everything around it.
 - **Say the disputed thing.** Turn the safe claim into one a rival would argue with, provided you can back it.
 - **Lead with the buried line.** The boldest sentence is often in paragraph four, or was cut from the brief.
 - **Pick a side.** Name who it's not for.
-- **Go closer.** Replace the summary with ten seconds of one real moment.
+- **Go closer.** Replace the summary with one exact thing from the reader's own day. Rules 3 and 8 in [taste.md](taste.md) still hold.
 - **Shrink the claim, sharpen the proof.** "Cuts your Monday report to six minutes" is bolder than "revolutionizes reporting".
-- **Break the expected order.** Price first. Catch first. Ending first.
+- **Break the expected order.** Price first, when they'd pay on the next screen. Ending first.
 
 ## Limits
 

@@ -12,7 +12,7 @@ Cut ideas first, sentences second, words last. Trimming words from six ideas lea
 
 ## Protect
 
-These get cut by accident and cost sales: the proof, the price or terms (when they'd pay on the next screen), the answer to the main doubt, what happens after the click, and the odd human detail that made it believable.
+These get cut by accident and cost sales: the proof, the price or terms, where rule 2 in [taste.md](taste.md) keeps them, the answer to the main doubt, what happens after the click, and the odd human detail that made it believable.
 
 **Don't clip.** "Foggy glass. Dry skin. Fixed fast." is shorter and worse. Keep whole sentences that sound like speech; drop whole sentences instead of amputating them.
 

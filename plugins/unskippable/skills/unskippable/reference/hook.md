@@ -1,6 +1,6 @@
 # hook: first lines and headlines
 
-A hook opens a question in the reader's mind that only the next line can close. It is a promise: the piece has to pay it.
+A hook makes the reader want the next line. It can open a question, say the whole useful thing plainly, or show something they can picture. Whatever it promises, the piece has to pay. See what won and lost in [greats.md](greats.md).
 
 ## Where hooks come from
 

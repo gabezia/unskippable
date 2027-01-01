@@ -20,10 +20,10 @@ import statistics
 import sys
 from pathlib import Path
 
-TYPES = ["email", "cold", "newsletter", "page", "ad", "hook", "subject", "transactional", "message", "post", "document"]
+TYPES = ["email", "cold", "newsletter", "page", "ad", "hook", "subject", "transactional", "message", "post", "document", "screen"]
 MAIL = {"email", "cold", "newsletter", "subject", "transactional"}
 COMMERCIAL = {"email", "cold", "newsletter"}
-EVERYDAY = {"message", "post", "document"}   # not selling: texts, personal and work emails, letters, speeches, posts, reports
+EVERYDAY = {"message", "post", "document", "screen"}   # not selling: texts, personal and work emails, letters, speeches, posts, reports, app and video text
 
 RULES = {
     # id: (level, what it catches)
@@ -62,6 +62,11 @@ RULES = {
     "ends-on-cost": ("warn", "Last line before the button is about paying or cancelling"),
     "homework": ("warn", "Asks the reader to do a chore before they've said yes"),
     "story-opening": ("warn", "Selling copy that opens on somebody else's story"),
+    "over-limit": ("error", "Screen text longer than the limit written beside its label"),
+    "says-it-twice": ("warn", "Same words used in two places on one screen"),
+    "dead-end": ("warn", "App message that doesn't say what happened or what to do"),
+    "brief-echo": ("warn", "Too much of the brief's own wording (needs --brief)"),
+    "matched-pair": ("warn", "Two clipped lines cut to match"),
     "me-first": ("note", "Talks about the sender more than the reader"),
     "long-sentence": ("note", "Sentence over 32 words"),
     "even-rhythm": ("note", "Sentences nearly all the same length"),
@@ -186,7 +191,7 @@ def norm_number(n):
     return n.replace(",", "").rstrip(".").lstrip("$").rstrip("%")
 
 
-def check(raw, kind, facts=None, today=None, step=None):
+def check(raw, kind, facts=None, today=None, step=None, brief=None):
     today = today or dt.date.today()
     fields, body, waived, is_html = parse(raw, kind)
     found = []
@@ -335,6 +340,35 @@ def check(raw, kind, facts=None, today=None, step=None):
         if t.strip(" *→>.!").lower() in WEAK_CTA:
             add("weak-cta", "Say what they get.", t)
 
+    # Sounds written, not said
+    if brief:
+        w, b = words(everything.lower()), words(brief.lower())
+        runs = {tuple(b[i:i + 3]) for i in range(len(b) - 2)}
+        lifted = {j for i in range(len(w) - 2) if tuple(w[i:i + 3]) in runs for j in (i, i + 1, i + 2)}
+        if len(w) >= 8 and len(lifted) / len(w) > .3:
+            add("brief-echo", f"{len(lifted) / len(w):.0%} of the words come straight from the brief. Put it away and say it.")
+    if kind in {"message", "transactional", "screen"}:
+        for line in main.split("\n"):
+            line = re.sub(r"^\W*[^:\n]{1,60}:\**[ \t]+", "", line) if kind == "screen" else line
+            parts = re.findall(r"[^.!?]+[.!?]", line)
+            for x, y in zip(parts, parts[1:]):
+                if 2 <= len(words(x)) <= 4 and len(words(x)) == len(words(y)) and x[-1] == y[-1]:
+                    add("matched-pair", "Say it as one ordinary sentence.", x + y)
+
+    # Screen text: one "Label (max 30): words" per line
+    if kind == "screen":
+        said = {}
+        for m in re.finditer(r"(?m)^\W*([^:\n]{1,60}?)\s*(?:\((?:max )?(\d+)\))?\s*:\**[ \t]+(\S.*?)\s*$", main):
+            label, cap, line = m.group(1).strip(" *"), m.group(2), m.group(3).strip(" *")
+            if cap and len(line) > int(cap):
+                add("over-limit", f"{label}: {len(line)} characters, limit {cap}.", line)
+            key = " ".join(words(line.lower()))
+            if len(words(line)) >= 2 and key in said and said[key] != label:
+                add("says-it-twice", f"Both {said[key]} and {label}.", line)
+            said.setdefault(key, label)
+        for m in re.finditer(r"(?i)\b(?:oops|whoops|uh[- ]oh|something went wrong|an (?:unknown |unexpected )?error (?:has )?occurred|are you sure\?|no data(?: available)?\b|invalid input)", main):
+            add("dead-end", "Say what happened and the way out, or what the button will do.", m.group(0))
+
     # The next step decides what belongs in the copy
     if kind in {"email", "ad", "page"}:
         lines = [l.strip() for l in main.split("\n") if l.strip()]
@@ -412,6 +446,7 @@ def main():
     ap.add_argument("files", nargs="*", help="file(s) to check, or - for standard input")
     ap.add_argument("--type", choices=TYPES, default="email")
     ap.add_argument("--facts", help="COPY.md: turns on 'Never say' and number checks")
+    ap.add_argument("--brief", help="the notes it was written from: warns when too much wording is lifted")
     ap.add_argument("--today", help="YYYY-MM-DD, for checking deadlines on the send date")
     ap.add_argument("--next", choices=["book", "buy"], help="what the button does; guessed from its words if left out")
     ap.add_argument("--json", action="store_true")
@@ -426,13 +461,14 @@ def main():
         return 1
     try:
         facts = Path(a.facts).read_text(encoding="utf-8") if a.facts else None
+        brief = Path(a.brief).read_text(encoding="utf-8") if a.brief else None
         today = dt.date.fromisoformat(a.today) if a.today else None
         results = []
         for f in a.files:
             raw = sys.stdin.read() if f == "-" else Path(f).read_text(encoding="utf-8")
             if not raw.strip():
                 raise ValueError(f"{f} is empty")
-            results.append({"file": f, **check(raw, a.type, facts, today, a.next)})
+            results.append({"file": f, **check(raw, a.type, facts, today, a.next, brief)})
     except (OSError, ValueError, UnicodeDecodeError) as e:
         print(f"check.py: {e}", file=sys.stderr)
         return 1

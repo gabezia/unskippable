@@ -41,7 +41,7 @@ The examples show the shape. Don't reuse them.
 
 ## Deliver
 
-Five pairs, ranked, each a different way in:
+When subject lines are the whole request, give five pairs, ranked, each a different way in. Inside another playbook, such as an email, give only what that playbook asks for.
 
 > **1. Subject** (character count)
 > Preview
